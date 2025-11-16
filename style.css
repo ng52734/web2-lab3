@@ -1,0 +1,16 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-family: Helvetica, Verdana, sans-serif;
+}
+
+canvas {
+    background: #000; 
+    border: 5px solid white; 
+    display: block;
+}
